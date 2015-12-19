@@ -1,5 +1,5 @@
 ### maestro
-**[[announce]]
+[[announce]]
 [[ban]]
 [[cantargetid]]
 [[chat]]
@@ -24,4 +24,4 @@
 [[toseconds]]
 [[unban]]
 [[userrank]]
-[[vote]]**
+[[vote]]
