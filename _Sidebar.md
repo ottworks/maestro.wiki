@@ -25,3 +25,10 @@
 **[[unban]]**  
 **[[userrank]]**  
 **[[vote]]**  
+[[bans]]  
+[[blue]]  
+[[commandaliases]]  
+[[commands]]  
+[[hooks]]  
+[[orange]]  
+[[users]]  
