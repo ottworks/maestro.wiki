@@ -1,1 +1,1 @@
-### The maestro library
+### maestro
